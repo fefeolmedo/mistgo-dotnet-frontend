@@ -2,7 +2,7 @@
 // Automatically switches between local and production based on where it's running
 const API_BASE_URL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
   ? 'http://localhost:5001'  // Local .NET API
-  : 'https://your-dotnet-api.azurewebsites.net';  // Will be updated after Azure deployment
+  : 'https://mistgo-dotnet-api.azurewebsites.net';  // Azure deployed .NET API
 
 // Token Management
 const TOKEN_KEY = 'mistgo_token';
